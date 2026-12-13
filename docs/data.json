@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:16:07+01:00",
+ "generated_at": "2026-12-13T22:43:23+01:00",
  "campaign": {
   "id": "52506066958996",
   "name": "Descarga Dossier CTN - Prospecting España"
@@ -21,15 +21,15 @@
  },
  "windows": {
   "last7": {
-   "from": "2026-12-05",
-   "to": "2026-12-11"
+   "from": "2026-12-06",
+   "to": "2026-12-12"
   },
   "prev7": {
-   "from": "2026-11-28",
-   "to": "2026-12-04"
+   "from": "2026-11-29",
+   "to": "2026-12-05"
   },
-  "yesterday": "2026-12-11",
-  "today": "2026-12-12"
+  "yesterday": "2026-12-12",
+  "today": "2026-12-13"
  },
  "totals": {
   "spend": 762.38,
@@ -2794,7 +2794,7 @@
    "level": "amber",
    "key": "cpl",
    "title": "Sin leads en 7 días",
-   "detail": "0,00 € gastados y ningún lead atribuido entre el 5 de dic y el 11 de dic."
+   "detail": "0,00 € gastados y ningún lead atribuido entre el 6 de dic y el 12 de dic."
   },
   {
    "level": "green",
